@@ -34,7 +34,7 @@ spec:
     spec:
       containers:
         - name: bank-container
-          image: 324908171224.dkr.ecr.us-east-1.amazonaws.com/bank:db
+          image: 685394895728.dkr.ecr.us-east-1.amazonaws.com/myecr-db:db
           ports:
             - name: mysql
               containerPort: 3306
